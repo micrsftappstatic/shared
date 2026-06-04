@@ -1,4 +1,4 @@
-package trmm
+package shared
 
 type CheckInNats struct {
 	Agentid string `json:"agent_id"`

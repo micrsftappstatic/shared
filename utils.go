@@ -1,4 +1,4 @@
-package trmm
+package shared
 
 import (
 	"os"
